@@ -1,0 +1,10 @@
+{
+  "TC-DEMO": [
+    "synthetic:TC-DEMO:G1",
+    "synthetic:TC-DEMO:G5"
+  ],
+  "TC-DEMO2": [
+    "synthetic:TC-DEMO2:G1",
+    "synthetic:TC-DEMO2:G5"
+  ]
+}

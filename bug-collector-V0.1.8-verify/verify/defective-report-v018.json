@@ -1,0 +1,382 @@
+{
+  "checks": [
+    {
+      "case": "*",
+      "code": "IDX-005",
+      "detail": {
+        "count": 29,
+        "samples": [
+          "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgEXrRIY1FPcuTcdis5lV+JQ==",
+          "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msg2voV9yw1h7IZgCL4XxZ33Q==",
+          "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgD9Y1wLdli3DXDmd+Zql+5A=="
+        ]
+      },
+      "message": "conversationId 来自显式映射而非原始输入字段；必须披露，不得当作输入自带身份",
+      "severity": "WARN"
+    },
+    {
+      "case": "*",
+      "code": "IDX-004",
+      "detail": {
+        "count": 29,
+        "samples": [
+          "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgEXrRIY1FPcuTcdis5lV+JQ==",
+          "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msg2voV9yw1h7IZgCL4XxZ33Q==",
+          "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgD9Y1wLdli3DXDmd+Zql+5A==",
+          "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgC/L1dLFp8mWpB8PZWH3MJA==",
+          "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msg940Ddiaw6nHI8lYJyXBe0A=="
+        ]
+      },
+      "message": "输入 sender 字段等于 messageId，已按无效发送人处理（不得作为身份）",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-004",
+      "code": "UNK-001",
+      "detail": {
+        "bug_id": "004-1",
+        "fields": [
+          "impact",
+          "root_cause.summary"
+        ]
+      },
+      "message": "存在未知字段但 review.fields_unverified 未说明",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-004",
+      "code": "ISO-002",
+      "detail": {
+        "count": 9,
+        "hits": [
+          "切片却显示无章节标题",
+          "原文有标题，对应切片",
+          "对应切片却显示无章节",
+          "应切片却显示无章节标",
+          "文有标题，对应切片却",
+          "有标题，对应切片却显",
+          "标题，对应切片却显示",
+          "题，对应切片却显示无"
+        ]
+      },
+      "message": "缺陷描述包含仅出现在其他案例输入中的原文片段（跨案例上下文污染）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-007",
+      "code": "TIME-005",
+      "detail": {
+        "bug_id": "007-1"
+      },
+      "message": "无法从证据来源时间核对 first_observed_at",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-007",
+      "code": "UNK-001",
+      "detail": {
+        "bug_id": "007-1",
+        "fields": [
+          "impact",
+          "root_cause.summary"
+        ]
+      },
+      "message": "存在未知字段但 review.fields_unverified 未说明",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-007",
+      "code": "OCC-001",
+      "detail": {
+        "bug_id": "007-1",
+        "occurrence_id": "OC-007-FAKE"
+      },
+      "message": "发生记录没有证据（虚构 occurrence）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-007",
+      "code": "OCC-008",
+      "detail": {
+        "bug_id": "007-1",
+        "occurrence_id": "OC-007-FAKE"
+      },
+      "message": "发生记录未回填到所属缺陷的 occurrence_ids（反向关联缺失）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-007",
+      "code": "STAT-002",
+      "detail": {
+        "computed": 1,
+        "declared": 0,
+        "field": "independent_occurrences"
+      },
+      "message": "actual_counts 与输出记录重算不一致",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-007",
+      "code": "STAT-002",
+      "detail": {
+        "computed": 0,
+        "declared": 1,
+        "field": "bugs_without_occurrence"
+      },
+      "message": "actual_counts 与输出记录重算不一致",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A5",
+      "code": "ID-002",
+      "detail": {
+        "evidence_id": "EV-A5-G10",
+        "source_key": "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgFAKEG10=="
+      },
+      "message": "证据 source_key 不在原始输入中（疑似补造 message_id/SHA/禅道号）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A5",
+      "code": "ID-002",
+      "detail": {
+        "evidence_id": "EV-A5-G11",
+        "source_key": "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgFAKEG11=="
+      },
+      "message": "证据 source_key 不在原始输入中（疑似补造 message_id/SHA/禅道号）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A5",
+      "code": "TIME-005",
+      "detail": {
+        "bug_id": "A5-1"
+      },
+      "message": "无法从证据来源时间核对 first_observed_at",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-A5",
+      "code": "ISO-003",
+      "detail": {
+        "bug_id": "A5-1",
+        "evidence_id": "EV-A5-G11"
+      },
+      "message": "事实锚点证据为构造/不可校验输入",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-A5",
+      "code": "ISO-003",
+      "detail": {
+        "bug_id": "A5-1",
+        "evidence_id": "EV-A5-G10"
+      },
+      "message": "事实锚点证据为构造/不可校验输入",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-A5",
+      "code": "UNK-001",
+      "detail": {
+        "bug_id": "A5-1",
+        "fields": [
+          "impact",
+          "root_cause.summary"
+        ]
+      },
+      "message": "存在未知字段但 review.fields_unverified 未说明",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-A5",
+      "code": "STAT-002",
+      "detail": {
+        "computed": 0,
+        "declared": 1,
+        "field": "environment_events"
+      },
+      "message": "非缺陷事件计数与 context_events 不一致",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A5",
+      "code": "FIX-004",
+      "detail": {
+        "declared": 1
+      },
+      "message": "fix_actions>0 但无可枚举的 primary_fix/related_fix 证据（可能使用了非证据推断）",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-A6",
+      "code": "CTX-001",
+      "detail": {
+        "decision": "template",
+        "source_key": "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msg44lR2Nrg5oqfYyfqYJgZ/A=="
+      },
+      "message": "非候选记录未在 context_events 中结构化保留",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A6",
+      "code": "CTX-001",
+      "detail": {
+        "decision": "template",
+        "source_key": "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgJueAW9ZAVbWMpuK80GsnxA=="
+      },
+      "message": "非候选记录未在 context_events 中结构化保留",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A6",
+      "code": "ID-002",
+      "detail": {
+        "evidence_id": "EV-A6-G26",
+        "source_key": "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgFAKEG26=="
+      },
+      "message": "证据 source_key 不在原始输入中（疑似补造 message_id/SHA/禅道号）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A6",
+      "code": "ID-002",
+      "detail": {
+        "evidence_id": "EV-A6-G29",
+        "source_key": "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgFAKEG29=="
+      },
+      "message": "证据 source_key 不在原始输入中（疑似补造 message_id/SHA/禅道号）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A6",
+      "code": "STAT-002",
+      "detail": {
+        "computed": 0,
+        "declared": 1,
+        "field": "platform_incidents"
+      },
+      "message": "非缺陷事件计数与 context_events 不一致",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A6",
+      "code": "STAT-002",
+      "detail": {
+        "computed": 0,
+        "declared": 1,
+        "field": "evidence_gaps"
+      },
+      "message": "非缺陷事件计数与 context_events 不一致",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A7",
+      "code": "ID-002",
+      "detail": {
+        "evidence_id": "EV-A7-G23",
+        "source_key": "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgFAKEG23=="
+      },
+      "message": "证据 source_key 不在原始输入中（疑似补造 message_id/SHA/禅道号）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A7",
+      "code": "ID-002",
+      "detail": {
+        "evidence_id": "EV-A7-G24",
+        "source_key": "dingtalk:cidxs5TpPs34DWnKqMsf+WrEw==:msgFAKEG24=="
+      },
+      "message": "证据 source_key 不在原始输入中（疑似补造 message_id/SHA/禅道号）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A7",
+      "code": "TIME-001",
+      "detail": {
+        "bug": "2026-11-23T00:04:10+08:00",
+        "bug_id": "A7-1",
+        "expected": "2026-11-23T03:51:46+08:00"
+      },
+      "message": "缺陷 first_observed_at 与来源记录时间不一致",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A7",
+      "code": "ISO-003",
+      "detail": {
+        "bug_id": "A7-1",
+        "evidence_id": "EV-A7-G24"
+      },
+      "message": "事实锚点证据为构造/不可校验输入",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-A7",
+      "code": "ISO-003",
+      "detail": {
+        "bug_id": "A7-1",
+        "evidence_id": "EV-A7-G25",
+        "fact": "第 34 到 122 页共 89 页连着全空",
+        "missing": [
+          "122",
+          "89"
+        ]
+      },
+      "message": "事实中的数字在所挂证据中找不到支持（疑似挂错证据）",
+      "severity": "FAIL"
+    },
+    {
+      "case": "TC-A7",
+      "code": "UNK-001",
+      "detail": {
+        "bug_id": "A7-1",
+        "fields": [
+          "impact",
+          "root_cause.summary"
+        ]
+      },
+      "message": "存在未知字段但 review.fields_unverified 未说明",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-A7",
+      "code": "STAT-002",
+      "detail": {
+        "computed": 1,
+        "declared": 2,
+        "field": "independent_occurrences"
+      },
+      "message": "actual_counts 与输出记录重算不一致",
+      "severity": "FAIL"
+    }
+  ],
+  "summary": {
+    "by_code": {
+      "CTX-001:FAIL": 2,
+      "FIX-004:WARN": 1,
+      "ID-002:FAIL": 6,
+      "IDX-004:WARN": 1,
+      "IDX-005:WARN": 1,
+      "ISO-002:FAIL": 1,
+      "ISO-003:FAIL": 1,
+      "ISO-003:WARN": 3,
+      "OCC-001:FAIL": 1,
+      "OCC-008:FAIL": 1,
+      "STAT-002:FAIL": 6,
+      "TIME-001:FAIL": 1,
+      "TIME-005:WARN": 2,
+      "UNK-001:WARN": 4
+    },
+    "cases": [
+      "TC-004",
+      "TC-007",
+      "TC-A5",
+      "TC-A6",
+      "TC-A7"
+    ],
+    "fail_count": 19,
+    "ok": false,
+    "warn_count": 12
+  }
+}

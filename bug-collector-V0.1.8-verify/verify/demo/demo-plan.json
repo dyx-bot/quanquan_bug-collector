@@ -1,0 +1,408 @@
+{
+  "run_id": "20261127-test-01",
+  "mode": "offline",
+  "cases": [
+    {
+      "case_id": "TC-DEMO",
+      "filter_results": [
+        {
+          "run_id": "20261127-test-01",
+          "batch_id": "b1",
+          "source_key": "synthetic:TC-DEMO:G1",
+          "record_type": "message",
+          "filter_decision": "context",
+          "priority": "mid",
+          "triage_reason": "report",
+          "reason": "单元测试筛选结论",
+          "analyzed_fields": [
+            "text"
+          ],
+          "evidence_role": null,
+          "linked_bug_id": null,
+          "decided_at": "2026-11-27T10:00:00+08:00"
+        },
+        {
+          "run_id": "20261127-test-01",
+          "batch_id": "b1",
+          "source_key": "synthetic:TC-DEMO:G5",
+          "record_type": "message",
+          "filter_decision": "candidate",
+          "priority": "mid",
+          "triage_reason": "report",
+          "reason": "单元测试筛选结论",
+          "analyzed_fields": [
+            "text"
+          ],
+          "evidence_role": null,
+          "linked_bug_id": null,
+          "decided_at": "2026-11-27T10:00:00+08:00"
+        }
+      ],
+      "candidates": [
+        {
+          "local_key": "c1",
+          "candidate_id": "c1",
+          "bug_candidate": {
+            "project": "offline-test",
+            "title": "[数据归集] 502 被显示为匹配失败",
+            "module": {
+              "name": "单测",
+              "confidence": "inferred"
+            },
+            "category": "defect",
+            "trigger_conditions": "单测",
+            "actual_behavior": "单测",
+            "expected_behavior": "单测",
+            "environment": {
+              "name": null,
+              "version": null,
+              "raw_text": null
+            },
+            "first_observed_at": "2026-11-27T10:00:00+08:00",
+            "root_cause": {
+              "summary": null,
+              "status": "unknown"
+            }
+          },
+          "source_refs": [
+            "synthetic:TC-DEMO:G5"
+          ],
+          "created_by_run": "20261127-test-01"
+        }
+      ],
+      "match_results": {
+        "items": [
+          {
+            "candidate_id": "c1",
+            "match_result": "new",
+            "confidence": "high",
+            "target_bug_id": "b1",
+            "match_basis": [
+              "单测"
+            ],
+            "differences": [],
+            "missing_evidence": []
+          }
+        ]
+      },
+      "bugs": [
+        {
+          "local_key": "b1",
+          "bug_id": "b1",
+          "project": "offline-test",
+          "title": "[数据归集] 502 被显示为匹配失败",
+          "module": {
+            "name": "单测",
+            "confidence": "confirmed"
+          },
+          "category": "defect",
+          "trigger_conditions": "单测触发",
+          "actual_behavior": "单测现象",
+          "expected_behavior": "单测预期",
+          "impact": null,
+          "environment": {
+            "name": null,
+            "version": null,
+            "raw_text": null
+          },
+          "first_observed_at": "2026-11-27T10:00:00+08:00",
+          "root_cause": {
+            "summary": null,
+            "status": "unknown"
+          },
+          "lifecycle": "open",
+          "source_status": {},
+          "recurrence_signals": [],
+          "evidence_ids": [
+            "e1"
+          ],
+          "related": [],
+          "merge": {
+            "merged_into": null,
+            "reason": null,
+            "merged_at": null
+          },
+          "review": {
+            "needed": false,
+            "reason": null,
+            "fields_unverified": []
+          },
+          "fact_anchors": [
+            {
+              "fact": "单测现象与证据原文一致",
+              "evidence_id": "e1",
+              "quote": "数据归集上传后匹配加工策略失败，前端统一显示为匹配失败"
+            }
+          ],
+          "created_at": "2026-11-27T10:00:00+08:00",
+          "updated_at": "2026-11-27T10:00:00+08:00",
+          "created_by_run": "20261127-test-01"
+        }
+      ],
+      "evidence": [
+        {
+          "local_key": "e1",
+          "evidence_id": "e1",
+          "source": "synthetic",
+          "source_key": "synthetic:TC-DEMO:G5",
+          "kind": "message",
+          "source_time": "2026-11-27T10:00:00+08:00",
+          "content_sha256": "5900fee56b421a59bee2a3c10197cbb44a12c56ef28093fe825caac529c3d56c",
+          "summary": "单元测试证据",
+          "quote": "数据归集上传后匹配加工策略失败，前端统一显示为匹配失败",
+          "raw_pointer": {
+            "path": "records_index.jsonl",
+            "source_key": "synthetic:TC-DEMO:G5",
+            "locator": "/source_key"
+          },
+          "bug_links": [
+            {
+              "bug_id": "b1",
+              "role": "report",
+              "basis": "单测",
+              "linked_at": "2026-11-27T10:00:00+08:00"
+            }
+          ]
+        }
+      ],
+      "occurrences": [
+        {
+          "local_key": "o1",
+          "occurrence_id": "o1",
+          "bug_id": "b1",
+          "kind": "first",
+          "observed_at": "2026-11-27T10:00:00+08:00",
+          "environment": null,
+          "reported_by": null,
+          "evidence_ids": [
+            "e1"
+          ],
+          "basis": "单测",
+          "confirmed_by": "run",
+          "diff_note": null,
+          "verified": false
+        }
+      ],
+      "transitions": [],
+      "review_queue": [],
+      "context_events": [
+        {
+          "local_key": "ce1",
+          "event_id": "dup",
+          "event_type": "background",
+          "source_key": "synthetic:TC-DEMO:G1",
+          "summary": "需求背景留痕",
+          "reason": "非缺陷事件留痕",
+          "evidence_ids": [],
+          "case_id": "TC-DEMO",
+          "created_at": "2026-11-27T10:00:00+08:00"
+        }
+      ],
+      "actual_counts_extra": {
+        "fix_actions": 0,
+        "coverage": "时间窗 2026-11-27 当日；来源 synthetic；时间精度 seconds；未知 0 条；事件去重已确认合并 0 组、待复核 0 条；未覆盖：无"
+      }
+    },
+    {
+      "case_id": "TC-DEMO2",
+      "filter_results": [
+        {
+          "run_id": "20261127-test-01",
+          "batch_id": "b1",
+          "source_key": "synthetic:TC-DEMO2:G1",
+          "record_type": "message",
+          "filter_decision": "context",
+          "priority": "mid",
+          "triage_reason": "report",
+          "reason": "单元测试筛选结论",
+          "analyzed_fields": [
+            "text"
+          ],
+          "evidence_role": null,
+          "linked_bug_id": null,
+          "decided_at": "2026-11-27T10:00:00+08:00"
+        },
+        {
+          "run_id": "20261127-test-01",
+          "batch_id": "b1",
+          "source_key": "synthetic:TC-DEMO2:G5",
+          "record_type": "message",
+          "filter_decision": "candidate",
+          "priority": "mid",
+          "triage_reason": "report",
+          "reason": "单元测试筛选结论",
+          "analyzed_fields": [
+            "text"
+          ],
+          "evidence_role": null,
+          "linked_bug_id": null,
+          "decided_at": "2026-11-27T10:00:00+08:00"
+        }
+      ],
+      "candidates": [
+        {
+          "local_key": "c1",
+          "candidate_id": "c1",
+          "bug_candidate": {
+            "project": "offline-test",
+            "title": "[数据归集] 502 被显示为匹配失败",
+            "module": {
+              "name": "单测",
+              "confidence": "inferred"
+            },
+            "category": "defect",
+            "trigger_conditions": "单测",
+            "actual_behavior": "单测",
+            "expected_behavior": "单测",
+            "environment": {
+              "name": null,
+              "version": null,
+              "raw_text": null
+            },
+            "first_observed_at": "2026-11-27T10:00:00+08:00",
+            "root_cause": {
+              "summary": null,
+              "status": "unknown"
+            }
+          },
+          "source_refs": [
+            "synthetic:TC-DEMO2:G5"
+          ],
+          "created_by_run": "20261127-test-01"
+        }
+      ],
+      "match_results": {
+        "items": [
+          {
+            "candidate_id": "c1",
+            "match_result": "new",
+            "confidence": "high",
+            "target_bug_id": "b1",
+            "match_basis": [
+              "单测"
+            ],
+            "differences": [],
+            "missing_evidence": []
+          }
+        ]
+      },
+      "bugs": [
+        {
+          "local_key": "b1",
+          "bug_id": "b1",
+          "project": "offline-test",
+          "title": "[数据归集] 502 被显示为匹配失败",
+          "module": {
+            "name": "单测",
+            "confidence": "confirmed"
+          },
+          "category": "defect",
+          "trigger_conditions": "单测触发",
+          "actual_behavior": "单测现象",
+          "expected_behavior": "单测预期",
+          "impact": null,
+          "environment": {
+            "name": null,
+            "version": null,
+            "raw_text": null
+          },
+          "first_observed_at": "2026-11-27T10:00:00+08:00",
+          "root_cause": {
+            "summary": null,
+            "status": "unknown"
+          },
+          "lifecycle": "open",
+          "source_status": {},
+          "recurrence_signals": [],
+          "evidence_ids": [
+            "e1"
+          ],
+          "related": [],
+          "merge": {
+            "merged_into": null,
+            "reason": null,
+            "merged_at": null
+          },
+          "review": {
+            "needed": false,
+            "reason": null,
+            "fields_unverified": []
+          },
+          "fact_anchors": [
+            {
+              "fact": "单测现象与证据原文一致",
+              "evidence_id": "e1",
+              "quote": "数据归集上传后匹配加工策略失败，前端统一显示为匹配失败"
+            }
+          ],
+          "created_at": "2026-11-27T10:00:00+08:00",
+          "updated_at": "2026-11-27T10:00:00+08:00",
+          "created_by_run": "20261127-test-01"
+        }
+      ],
+      "evidence": [
+        {
+          "local_key": "e1",
+          "evidence_id": "e1",
+          "source": "synthetic",
+          "source_key": "synthetic:TC-DEMO2:G5",
+          "kind": "message",
+          "source_time": "2026-11-27T10:00:00+08:00",
+          "content_sha256": "5900fee56b421a59bee2a3c10197cbb44a12c56ef28093fe825caac529c3d56c",
+          "summary": "单元测试证据",
+          "quote": "数据归集上传后匹配加工策略失败，前端统一显示为匹配失败",
+          "raw_pointer": {
+            "path": "records_index.jsonl",
+            "source_key": "synthetic:TC-DEMO2:G5",
+            "locator": "/source_key"
+          },
+          "bug_links": [
+            {
+              "bug_id": "b1",
+              "role": "report",
+              "basis": "单测",
+              "linked_at": "2026-11-27T10:00:00+08:00"
+            }
+          ]
+        }
+      ],
+      "occurrences": [
+        {
+          "local_key": "o1",
+          "occurrence_id": "o1",
+          "bug_id": "b1",
+          "kind": "first",
+          "observed_at": "2026-11-27T10:00:00+08:00",
+          "environment": null,
+          "reported_by": null,
+          "evidence_ids": [
+            "e1"
+          ],
+          "basis": "单测",
+          "confirmed_by": "run",
+          "diff_note": null,
+          "verified": false
+        }
+      ],
+      "transitions": [],
+      "review_queue": [],
+      "context_events": [
+        {
+          "local_key": "ce1",
+          "event_id": "dup",
+          "event_type": "background",
+          "source_key": "synthetic:TC-DEMO2:G1",
+          "summary": "需求背景留痕",
+          "reason": "非缺陷事件留痕",
+          "evidence_ids": [],
+          "case_id": "TC-DEMO2",
+          "created_at": "2026-11-27T10:00:00+08:00"
+        }
+      ],
+      "actual_counts_extra": {
+        "fix_actions": 0,
+        "coverage": "时间窗 2026-11-27 当日；来源 synthetic；时间精度 seconds；未知 0 条；事件去重已确认合并 0 组、待复核 0 条；未覆盖：无"
+      }
+    }
+  ]
+}

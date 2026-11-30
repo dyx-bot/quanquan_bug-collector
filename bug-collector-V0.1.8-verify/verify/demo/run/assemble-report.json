@@ -1,0 +1,85 @@
+{
+  "run_id": "20261127-test-01",
+  "mode": "offline",
+  "ok": true,
+  "cases": {
+    "TC-DEMO": {
+      "allocated": {
+        "offline-20261127-test-01-BUG-0001": "TC-DEMO::b1",
+        "offline-20261127-test-01-EV-0001": "TC-DEMO::e1",
+        "offline-20261127-test-01-OC-0001": "TC-DEMO::o1"
+      },
+      "derived": {
+        "candidate_sources": {
+          "CAND-20261127-test-01-0001": [
+            "synthetic:TC-DEMO:G5"
+          ]
+        },
+        "candidate_ids": {
+          "synthetic:TC-DEMO:G1": [],
+          "synthetic:TC-DEMO:G5": [
+            "CAND-20261127-test-01-0001"
+          ]
+        },
+        "occurrence_ids": {
+          "offline-20261127-test-01-BUG-0001": [
+            "offline-20261127-test-01-OC-0001"
+          ]
+        }
+      },
+      "conflicts": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "ASM-COV-001",
+          "message": "未提供 fix_actions_note，脚本不代为填写（校验会相应报出）",
+          "detail": null
+        }
+      ]
+    },
+    "TC-DEMO2": {
+      "allocated": {
+        "offline-20261127-test-01-BUG-0002": "TC-DEMO2::b1",
+        "offline-20261127-test-01-EV-0002": "TC-DEMO2::e1",
+        "offline-20261127-test-01-OC-0002": "TC-DEMO2::o1"
+      },
+      "derived": {
+        "candidate_sources": {
+          "CAND-20261127-test-01-0002": [
+            "synthetic:TC-DEMO2:G5"
+          ]
+        },
+        "candidate_ids": {
+          "synthetic:TC-DEMO2:G1": [],
+          "synthetic:TC-DEMO2:G5": [
+            "CAND-20261127-test-01-0002"
+          ]
+        },
+        "occurrence_ids": {
+          "offline-20261127-test-01-BUG-0002": [
+            "offline-20261127-test-01-OC-0002"
+          ]
+        }
+      },
+      "conflicts": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "ASM-COV-001",
+          "message": "未提供 fix_actions_note，脚本不代为填写（校验会相应报出）",
+          "detail": null
+        }
+      ]
+    }
+  },
+  "summary": {
+    "cases": 2,
+    "bugs": 2,
+    "evidence": 2,
+    "occurrences": 2,
+    "candidates": 2,
+    "context_events": 2,
+    "conflicts": 0,
+    "errors": 0
+  }
+}

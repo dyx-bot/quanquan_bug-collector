@@ -1,0 +1,31 @@
+{
+  "run_id": "20261127-test-01",
+  "cases": {
+    "TC-DEMO": {
+      "case_id": "TC-DEMO",
+      "bug_ids": [
+        "offline-20261127-test-01-BUG-0001"
+      ],
+      "evidence_ids": [
+        "offline-20261127-test-01-EV-0001"
+      ],
+      "counts": {
+        "confirmed_defects": 1,
+        "suspect_defects": 0,
+        "evidence_items": 1,
+        "independent_occurrences": 1,
+        "repeat_unresolved_events": 0,
+        "recurrence_events": 0,
+        "unresolved_open_bugs": 1,
+        "related_cases": 0,
+        "bugs_without_occurrence": 0,
+        "recurrence_by_subtype": {
+          "repeat_after_fix": 0,
+          "rollback_regress": 0
+        },
+        "coverage": "时间窗 2026-11-27 当日；来源 synthetic；时间精度 seconds；未知 0 条；事件去重已确认合并 0 组、待复核 0 条；未覆盖：无",
+        "fix_actions": 0
+      }
+    }
+  }
+}

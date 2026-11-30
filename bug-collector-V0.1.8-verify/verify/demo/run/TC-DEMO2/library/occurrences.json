@@ -1,0 +1,18 @@
+[
+  {
+    "local_key": "o1",
+    "occurrence_id": "offline-20261127-test-01-OC-0002",
+    "bug_id": "offline-20261127-test-01-BUG-0002",
+    "kind": "first",
+    "observed_at": "2026-11-27T10:00:00+08:00",
+    "environment": null,
+    "reported_by": null,
+    "evidence_ids": [
+      "offline-20261127-test-01-EV-0002"
+    ],
+    "basis": "单测",
+    "confirmed_by": "run",
+    "diff_note": null,
+    "verified": false
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "local_key": "b1",
+    "bug_id": "offline-20261127-test-01-BUG-0001",
+    "project": "offline-test",
+    "title": "[数据归集] 502 被显示为匹配失败",
+    "module": {
+      "name": "单测",
+      "confidence": "confirmed"
+    },
+    "category": "defect",
+    "trigger_conditions": "单测触发",
+    "actual_behavior": "单测现象",
+    "expected_behavior": "单测预期",
+    "impact": null,
+    "environment": {
+      "name": null,
+      "version": null,
+      "raw_text": null
+    },
+    "first_observed_at": "2026-11-27T10:00:00+08:00",
+    "root_cause": {
+      "summary": null,
+      "status": "unknown"
+    },
+    "lifecycle": "open",
+    "source_status": {},
+    "recurrence_signals": [],
+    "evidence_ids": [
+      "offline-20261127-test-01-EV-0001"
+    ],
+    "related": [],
+    "merge": {
+      "merged_into": null,
+      "reason": null,
+      "merged_at": null
+    },
+    "review": {
+      "needed": false,
+      "reason": null,
+      "fields_unverified": []
+    },
+    "fact_anchors": [
+      {
+        "fact": "单测现象与证据原文一致",
+        "evidence_id": "offline-20261127-test-01-EV-0001",
+        "quote": "数据归集上传后匹配加工策略失败，前端统一显示为匹配失败"
+      }
+    ],
+    "created_at": "2026-11-27T10:00:00+08:00",
+    "updated_at": "2026-11-27T10:00:00+08:00",
+    "created_by_run": "20261127-test-01",
+    "occurrence_ids": [
+      "offline-20261127-test-01-OC-0001"
+    ]
+  }
+]

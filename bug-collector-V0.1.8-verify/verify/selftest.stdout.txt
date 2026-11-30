@@ -1,0 +1,1 @@
+{"ok": true, "clean_exit": 0, "offline_clean_exit": 0, "defective_exit": 2, "offline_defective_exit": 2, "codes": {"ISO-002": 1, "OCC-001": 1, "STAT-002": 6, "ID-002": 6, "CTX-001": 2, "TIME-001": 1, "ISO-003": 1}, "offline_codes": {"ZEN-002": 1, "ZEN-003": 1, "ZEN-001": 1, "MRV-001": 1, "FIX-001": 1, "STAT-008": 1, "OFF-003": 1, "OFF-001": 2, "OFF-002": 1}}

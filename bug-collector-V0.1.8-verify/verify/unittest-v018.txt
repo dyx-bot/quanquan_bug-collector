@@ -1,0 +1,37 @@
+test_alias_occurrence_kind_and_time_untouched (test_v018_linkage.TestAssembleLinks.test_alias_occurrence_kind_and_time_untouched) ... ok
+test_auxiliary_source_rejected_not_backfilled (test_v018_linkage.TestAssembleLinks.test_auxiliary_source_rejected_not_backfilled) ... ok
+test_bug_multiple_occurrences_backfilled (test_v018_linkage.TestAssembleLinks.test_bug_multiple_occurrences_backfilled) ... ok
+test_bug_without_occurrence_empty (test_v018_linkage.TestAssembleLinks.test_bug_without_occurrence_empty) ... ok
+test_candidate_multiple_sources (test_v018_linkage.TestAssembleLinks.test_candidate_multiple_sources) ... ok
+test_context_events_same_source_unique_ids (test_v018_linkage.TestAssembleLinks.test_context_events_same_source_unique_ids) ... ok
+test_declared_candidate_ids_conflict_surfaced (test_v018_linkage.TestAssembleLinks.test_declared_candidate_ids_conflict_surfaced) ... ok
+test_declared_occurrence_ids_conflict_corrected (test_v018_linkage.TestAssembleLinks.test_declared_occurrence_ids_conflict_corrected) ... ok
+test_duplicate_event_ids_reassigned_with_warning (test_v018_linkage.TestAssembleLinks.test_duplicate_event_ids_reassigned_with_warning) ... ok
+test_object_ids_unique_across_cases (test_v018_linkage.TestAssembleLinks.test_object_ids_unique_across_cases) ... ok
+test_occurrence_unknown_bug (test_v018_linkage.TestAssembleLinks.test_occurrence_unknown_bug) ... ok
+test_one_source_multiple_candidates (test_v018_linkage.TestAssembleLinks.test_one_source_multiple_candidates) ... ok
+test_one_to_one_candidate_source (test_v018_linkage.TestAssembleLinks.test_one_to_one_candidate_source) ... ok
+test_unknown_source_record (test_v018_linkage.TestAssembleLinks.test_unknown_source_record) ... ok
+test_bug_without_occurrence_is_legal (test_v018_linkage.TestValidatorLinkage.test_bug_without_occurrence_is_legal) ... ok
+test_cand003_filter_references_unknown_candidate (test_v018_linkage.TestValidatorLinkage.test_cand003_filter_references_unknown_candidate) ... ok
+test_cand005_candidate_ref_not_backlinked (test_v018_linkage.TestValidatorLinkage.test_cand005_candidate_ref_not_backlinked) ... ok
+test_cand006_record_candidate_not_in_source_refs (test_v018_linkage.TestValidatorLinkage.test_cand006_record_candidate_not_in_source_refs) ... ok
+test_cand007_candidate_without_source_refs (test_v018_linkage.TestValidatorLinkage.test_cand007_candidate_without_source_refs) ... ok
+test_cand008_auxiliary_record_with_candidate_ids (test_v018_linkage.TestValidatorLinkage.test_cand008_auxiliary_record_with_candidate_ids) ... ok
+test_cand009_candidate_sourced_only_from_auxiliary_records (test_v018_linkage.TestValidatorLinkage.test_cand009_candidate_sourced_only_from_auxiliary_records) ... ok
+test_cand010_source_not_in_case_filters (test_v018_linkage.TestValidatorLinkage.test_cand010_source_not_in_case_filters) ... ok
+test_clean_case_has_no_new_linkage_failures (test_v018_linkage.TestValidatorLinkage.test_clean_case_has_no_new_linkage_failures) ... ok
+test_ctx004_duplicate_event_id (test_v018_linkage.TestValidatorLinkage.test_ctx004_duplicate_event_id) ... ok
+test_ctx004_missing_event_id (test_v018_linkage.TestValidatorLinkage.test_ctx004_missing_event_id) ... ok
+test_iso001_candidate_source_from_other_case (test_v018_linkage.TestValidatorLinkage.test_iso001_candidate_source_from_other_case) ... ok
+test_iso004_cross_case_object_id_duplication (test_v018_linkage.TestValidatorLinkage.test_iso004_cross_case_object_id_duplication) ... ok
+test_occ006_occurrence_ids_not_array (test_v018_linkage.TestValidatorLinkage.test_occ006_occurrence_ids_not_array) ... ok
+test_occ007_orphan_occurrence_reference (test_v018_linkage.TestValidatorLinkage.test_occ007_orphan_occurrence_reference) ... ok
+test_occ008_empty_occurrence_ids_but_occurrence_exists (test_v018_linkage.TestValidatorLinkage.test_occ008_empty_occurrence_ids_but_occurrence_exists) ... ok
+test_occ009_duplicate_occurrence_ids (test_v018_linkage.TestValidatorLinkage.test_occ009_duplicate_occurrence_ids) ... ok
+test_occ009_occurrence_wrongly_attached_to_other_bug (test_v018_linkage.TestValidatorLinkage.test_occ009_occurrence_wrongly_attached_to_other_bug) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.045s
+
+OK

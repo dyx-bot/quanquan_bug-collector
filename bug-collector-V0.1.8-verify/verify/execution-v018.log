@@ -1,0 +1,90 @@
+$ python3 -I -m py_compile scripts/bc_validate.py skill/scripts/bc_validate.py skill/scripts/bc_assemble.py tests/test_v018_linkage.py
+[exit=0]
+
+$ python3 -I scripts/make_fixtures.py
+{"clean": "/data/circle_runtime/workspaces/pangu-circle/019efc4a-a1f2-72cc-a58a-0e39e6b1be44/01a0dd40-e11a-7862-9dfc-dc8eff741433/work/bug-collector-v018-1127/fixtures/clean", "defective": "/data/circle_runtime/workspaces/pangu-circle/019efc4a-a1f2-72cc-a58a-0e39e6b1be44/01a0dd40-e11a-7862-9dfc-dc8eff741433/work/bug-collector-v018-1127/fixtures/defective", "offline_clean": "/data/circle_runtime/workspaces/pangu-circle/019efc4a-a1f2-72cc-a58a-0e39e6b1be44/01a0dd40-e11a-7862-9dfc-dc8eff741433/work/bug-collector-v018-1127/fixtures/offline-clean", "offline_defective": "/data/circle_runtime/workspaces/pangu-circle/019efc4a-a1f2-72cc-a58a-0e39e6b1be44/01a0dd40-e11a-7862-9dfc-dc8eff741433/work/bug-collector-v018-1127/fixtures/offline-defective", "cases": 5, "offline_cases": 3}
+[exit=0]
+
+$ python3 -I scripts/bc_validate.py --index fixtures/index --runs-root fixtures/clean --out verify/clean-report-v018.json
+{"ok": true, "cases": ["TC-004", "TC-007", "TC-A5", "TC-A6", "TC-A7"], "fail_count": 0, "warn_count": 8, "by_code": {"IDX-005:WARN": 1, "IDX-004:WARN": 1, "UNK-001:WARN": 4, "TIME-005:WARN": 1, "FIX-004:WARN": 1}}
+[exit=0]
+
+$ python3 -I scripts/bc_validate.py --index fixtures/index --runs-root fixtures/defective --out verify/defective-report-v018.json
+{"ok": false, "cases": ["TC-004", "TC-007", "TC-A5", "TC-A6", "TC-A7"], "fail_count": 19, "warn_count": 12, "by_code": {"IDX-005:WARN": 1, "IDX-004:WARN": 1, "UNK-001:WARN": 4, "ISO-002:FAIL": 1, "TIME-005:WARN": 2, "OCC-001:FAIL": 1, "OCC-008:FAIL": 1, "STAT-002:FAIL": 6, "ID-002:FAIL": 6, "ISO-003:WARN": 3, "FIX-004:WARN": 1, "CTX-001:FAIL": 2, "TIME-001:FAIL": 1, "ISO-003:FAIL": 1}}
+[exit=2]
+
+$ python3 -I scripts/bc_validate.py --index fixtures/offline-index --runs-root fixtures/offline-clean --out verify/offclean-report-v018.json
+{"ok": true, "cases": ["TC-OFF", "TC-OFF2", "TC-OFF3"], "fail_count": 0, "warn_count": 4, "by_code": {"IDX-005:WARN": 1, "IDX-004:WARN": 1, "UNK-001:WARN": 2}}
+[exit=0]
+
+$ python3 -I scripts/bc_validate.py --index fixtures/offline-index --runs-root fixtures/offline-defective --out verify/offdef-report-v018.json
+{"ok": false, "cases": ["TC-OFF", "TC-OFF2", "TC-OFF3"], "fail_count": 11, "warn_count": 8, "by_code": {"IDX-005:WARN": 1, "IDX-004:WARN": 1, "TIME-005:WARN": 1, "ZEN-002:FAIL": 1, "ZEN-003:FAIL": 1, "ZEN-001:FAIL": 1, "MRV-001:FAIL": 1, "UNK-001:WARN": 2, "FIX-001:FAIL": 1, "STAT-008:FAIL": 1, "OFF-003:FAIL": 1, "OFF-001:FAIL": 2, "CTX-001:FAIL": 1, "EV-001:WARN": 1, "ATT-001:WARN": 1, "ATT-002:WARN": 1, "OFF-002:FAIL": 1}}
+[exit=2]
+
+$ python3 -I -m unittest discover -s tests -v
+test_alias_occurrence_kind_and_time_untouched (test_v018_linkage.TestAssembleLinks.test_alias_occurrence_kind_and_time_untouched) ... ok
+test_auxiliary_source_rejected_not_backfilled (test_v018_linkage.TestAssembleLinks.test_auxiliary_source_rejected_not_backfilled) ... ok
+test_bug_multiple_occurrences_backfilled (test_v018_linkage.TestAssembleLinks.test_bug_multiple_occurrences_backfilled) ... ok
+test_bug_without_occurrence_empty (test_v018_linkage.TestAssembleLinks.test_bug_without_occurrence_empty) ... ok
+test_candidate_multiple_sources (test_v018_linkage.TestAssembleLinks.test_candidate_multiple_sources) ... ok
+test_context_events_same_source_unique_ids (test_v018_linkage.TestAssembleLinks.test_context_events_same_source_unique_ids) ... ok
+test_declared_candidate_ids_conflict_surfaced (test_v018_linkage.TestAssembleLinks.test_declared_candidate_ids_conflict_surfaced) ... ok
+test_declared_occurrence_ids_conflict_corrected (test_v018_linkage.TestAssembleLinks.test_declared_occurrence_ids_conflict_corrected) ... ok
+test_duplicate_event_ids_reassigned_with_warning (test_v018_linkage.TestAssembleLinks.test_duplicate_event_ids_reassigned_with_warning) ... ok
+test_object_ids_unique_across_cases (test_v018_linkage.TestAssembleLinks.test_object_ids_unique_across_cases) ... ok
+test_occurrence_unknown_bug (test_v018_linkage.TestAssembleLinks.test_occurrence_unknown_bug) ... ok
+test_one_source_multiple_candidates (test_v018_linkage.TestAssembleLinks.test_one_source_multiple_candidates) ... ok
+test_one_to_one_candidate_source (test_v018_linkage.TestAssembleLinks.test_one_to_one_candidate_source) ... ok
+test_unknown_source_record (test_v018_linkage.TestAssembleLinks.test_unknown_source_record) ... ok
+test_bug_without_occurrence_is_legal (test_v018_linkage.TestValidatorLinkage.test_bug_without_occurrence_is_legal) ... ok
+test_cand003_filter_references_unknown_candidate (test_v018_linkage.TestValidatorLinkage.test_cand003_filter_references_unknown_candidate) ... ok
+test_cand005_candidate_ref_not_backlinked (test_v018_linkage.TestValidatorLinkage.test_cand005_candidate_ref_not_backlinked) ... ok
+test_cand006_record_candidate_not_in_source_refs (test_v018_linkage.TestValidatorLinkage.test_cand006_record_candidate_not_in_source_refs) ... ok
+test_cand007_candidate_without_source_refs (test_v018_linkage.TestValidatorLinkage.test_cand007_candidate_without_source_refs) ... ok
+test_cand008_auxiliary_record_with_candidate_ids (test_v018_linkage.TestValidatorLinkage.test_cand008_auxiliary_record_with_candidate_ids) ... ok
+test_cand009_candidate_sourced_only_from_auxiliary_records (test_v018_linkage.TestValidatorLinkage.test_cand009_candidate_sourced_only_from_auxiliary_records) ... ok
+test_cand010_source_not_in_case_filters (test_v018_linkage.TestValidatorLinkage.test_cand010_source_not_in_case_filters) ... ok
+test_clean_case_has_no_new_linkage_failures (test_v018_linkage.TestValidatorLinkage.test_clean_case_has_no_new_linkage_failures) ... ok
+test_ctx004_duplicate_event_id (test_v018_linkage.TestValidatorLinkage.test_ctx004_duplicate_event_id) ... ok
+test_ctx004_missing_event_id (test_v018_linkage.TestValidatorLinkage.test_ctx004_missing_event_id) ... ok
+test_iso001_candidate_source_from_other_case (test_v018_linkage.TestValidatorLinkage.test_iso001_candidate_source_from_other_case) ... ok
+test_iso004_cross_case_object_id_duplication (test_v018_linkage.TestValidatorLinkage.test_iso004_cross_case_object_id_duplication) ... ok
+test_occ006_occurrence_ids_not_array (test_v018_linkage.TestValidatorLinkage.test_occ006_occurrence_ids_not_array) ... ok
+test_occ007_orphan_occurrence_reference (test_v018_linkage.TestValidatorLinkage.test_occ007_orphan_occurrence_reference) ... ok
+test_occ008_empty_occurrence_ids_but_occurrence_exists (test_v018_linkage.TestValidatorLinkage.test_occ008_empty_occurrence_ids_but_occurrence_exists) ... ok
+test_occ009_duplicate_occurrence_ids (test_v018_linkage.TestValidatorLinkage.test_occ009_duplicate_occurrence_ids) ... ok
+test_occ009_occurrence_wrongly_attached_to_other_bug (test_v018_linkage.TestValidatorLinkage.test_occ009_occurrence_wrongly_attached_to_other_bug) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.045s
+
+OK
+[exit=0]
+
+$ python3 -I scripts/selftest_scripts.py
+{"ok": true, "clean_exit": 0, "offline_clean_exit": 0, "defective_exit": 2, "offline_defective_exit": 2, "unit_tests_exit": 0, "codes": {"ISO-002": 1, "OCC-001": 1, "OCC-008": 1, "STAT-002": 6, "ID-002": 6, "CTX-001": 2, "TIME-001": 1, "ISO-003": 1}, "offline_codes": {"ZEN-002": 1, "ZEN-003": 1, "ZEN-001": 1, "MRV-001": 1, "FIX-001": 1, "STAT-008": 1, "OFF-003": 1, "OFF-001": 2, "CTX-001": 1, "OFF-002": 1}}
+[exit=0]
+
+$ python3 -I scripts/check_consistency_v018.py
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "passed_count": 168
+}
+[exit=0]
+
+$ python3 -I skill/scripts/bc_assemble.py --plan verify/demo/demo-plan.json --out verify/demo/run
+{"cases": 2, "bugs": 2, "evidence": 2, "occurrences": 2, "candidates": 2, "context_events": 2, "conflicts": 0, "errors": 0}
+[exit=0]
+
+$ python3 -I scripts/bc_validate.py --index verify/demo/index --runs-root verify/demo/run --out verify/demo/validate-report.json
+{"ok": true, "cases": ["TC-DEMO", "TC-DEMO2"], "fail_count": 0, "warn_count": 2, "by_code": {"UNK-001:WARN": 2}}
+[exit=0]
+
+$ python3 -I skill/scripts/bc_assemble.py --plan verify/demo/demo-plan-bad.json --out verify/demo/run-bad
+{"cases": 1, "bugs": 1, "evidence": 1, "occurrences": 1, "candidates": 1, "context_events": 1, "conflicts": 0, "errors": 1}
+[exit=3]
+

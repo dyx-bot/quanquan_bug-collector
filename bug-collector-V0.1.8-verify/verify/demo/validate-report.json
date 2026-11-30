@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "case": "TC-DEMO",
+      "code": "UNK-001",
+      "detail": {
+        "bug_id": "offline-20261127-test-01-BUG-0001",
+        "fields": [
+          "impact",
+          "root_cause.summary"
+        ]
+      },
+      "message": "存在未知字段但 review.fields_unverified 未说明",
+      "severity": "WARN"
+    },
+    {
+      "case": "TC-DEMO2",
+      "code": "UNK-001",
+      "detail": {
+        "bug_id": "offline-20261127-test-01-BUG-0002",
+        "fields": [
+          "impact",
+          "root_cause.summary"
+        ]
+      },
+      "message": "存在未知字段但 review.fields_unverified 未说明",
+      "severity": "WARN"
+    }
+  ],
+  "summary": {
+    "by_code": {
+      "UNK-001:WARN": 2
+    },
+    "cases": [
+      "TC-DEMO",
+      "TC-DEMO2"
+    ],
+    "fail_count": 0,
+    "ok": true,
+    "warn_count": 2
+  }
+}
