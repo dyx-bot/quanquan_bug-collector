@@ -1,1 +1,0 @@
-{"cases": 1, "bugs": 1, "evidence": 1, "occurrences": 1, "candidates": 1, "context_events": 1, "conflicts": 0, "errors": 1}
